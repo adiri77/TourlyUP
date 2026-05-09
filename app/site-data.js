@@ -1,0 +1,243 @@
+export const navLinks = [
+  ["/", "home"],
+  ["/about", "about us"],
+  ["/destinations", "destinations"],
+  ["/packages", "packages"],
+  ["/cab-booking", "cab booking"],
+  ["/contact", "contact us"],
+];
+
+export const socialLinks = ["logo-facebook", "logo-twitter", "logo-youtube"];
+
+export const trustStats = [
+  ["8+", "UP cities covered"],
+  ["24/7", "Trip assistance"],
+  ["Local", "Driver network"],
+  ["4.8/5", "Traveller rating"],
+];
+
+export const destinations = [
+  {
+    slug: "varanasi",
+    image: "up-photo-varanasi.jpg",
+    alt: "Varanasi ghats and Ganga river",
+    country: "Varanasi",
+    title: "Kashi Vishwanath & Ganga Aarti",
+    text: "Temple darshan, sunrise boat ride, Sarnath visit, local food stops, and smooth cab planning from your hotel.",
+    duration: "1-2 days",
+    bestFor: "Pilgrimage, family darshan, culture",
+    spots: [
+      "Kashi Vishwanath",
+      "Dashashwamedh Ghat",
+      "Sarnath",
+      "Assi Ghat",
+      "Manikarnika Ghat",
+      "Banaras Hindu University",
+      "More",
+    ],
+    routes: ["Varanasi airport pickup", "Varanasi to Ayodhya", "Varanasi to Prayagraj", "Allahabad to Varanasi"],
+  },
+  {
+    slug: "ayodhya",
+    image: "up-photo-ayodhya.jpg",
+    alt: "Ayodhya temple travel",
+    country: "Ayodhya",
+    title: "Ram Mandir & Sacred Ayodhya",
+    text: "Comfortable Ayodhya trips with temple visits, Saryu aarti, local transfers, and family-friendly itineraries.",
+    duration: "1-2 days",
+    bestFor: "Ram Mandir darshan, family pilgrimage",
+    spots: [
+      "Ram Mandir",
+      "Hanuman Garhi",
+      "Saryu Ghat",
+      "Kanak Bhawan",
+      "Dashrath Mahal",
+      "Nageshwarnath Temple",
+      "More",
+    ],
+    routes: ["Varanasi to Ayodhya", "Lucknow to Ayodhya", "Allahabad to Ayodhya", "Ayodhya local cab"],
+  },
+  {
+    slug: "prayagraj",
+    image: "up-photo-prayagraj.jpg",
+    alt: "Prayagraj Sangam and river confluence",
+    country: "Prayagraj",
+    title: "Triveni Sangam & Allahabad Heritage",
+    text: "Sangam boat arrangements, Bade Hanuman Mandir, Anand Bhavan, and one-day or multi-city UP routes.",
+    duration: "1 day",
+    bestFor: "Sangam snan, heritage, short trips",
+    spots: [
+      "Triveni Sangam",
+      "Bade Hanuman Mandir",
+      "Anand Bhavan",
+      "Allahabad Fort",
+      "Akshayavat",
+      "Khusro Bagh",
+      "More",
+    ],
+    routes: ["Varanasi to Prayagraj", "Allahabad to Ayodhya", "Prayagraj to Chitrakoot", "Allahabad local sightseeing"],
+  },
+  {
+    slug: "chitrakoot-mirzapur",
+    image: "up-photo-mirzapur.jpg",
+    alt: "Chitrakoot hills and Mirzapur waterfall",
+    country: "Chitrakoot & Mirzapur",
+    title: "Hills, Waterfalls & Pilgrimage",
+    text: "Plan Chitrakoot dham, Vindhyachal, Mirzapur waterfalls, local sightseeing, and relaxed road-trip pacing.",
+    duration: "2-3 days",
+    bestFor: "Nature, temples, relaxed road trips",
+    spots: [
+      "Ramghat",
+      "Kamadgiri",
+      "Vindhyavasini Mandir",
+      "Mirzapur waterfalls",
+      "Hanuman Dhara",
+      "Gupt Godavari",
+      "More",
+    ],
+    routes: ["Varanasi to Mirzapur", "Allahabad to Chitrakoot", "Prayagraj to Chitrakoot", "Chitrakoot to Vindhyachal"],
+  },
+  {
+    slug: "lucknow-kanpur",
+    image: "up-photo-lucknow.jpg",
+    alt: "Lucknow and Kanpur heritage city travel",
+    country: "Lucknow & Kanpur",
+    title: "Nawabi Heritage & City Travel",
+    text: "Airport pickup, Lucknow heritage, food trails, Kanpur business travel, and connecting cabs across UP.",
+    duration: "1-2 days",
+    bestFor: "Airport pickup, heritage, business travel",
+    spots: [
+      "Bara Imambara",
+      "Rumi Darwaza",
+      "Hazratganj",
+      "Kanpur city transfers",
+      "Chota Imambara",
+      "British Residency",
+      "More",
+    ],
+    routes: ["Lucknow airport pickup", "Lucknow to Kanpur", "Lucknow to Ayodhya", "Allahabad to Lucknow"],
+  },
+  {
+    slug: "agra",
+    image: "up-photo-agra.jpg",
+    alt: "Taj Mahal in Agra, Uttar Pradesh",
+    country: "Agra",
+    title: "Taj Mahal & Agra Heritage",
+    text: "Plan Taj Mahal, Agra Fort, Mehtab Bagh, Fatehpur Sikri, and smooth private cab transfers with local timing support.",
+    duration: "1-2 days",
+    bestFor: "Couples, heritage, first-time UP visitors",
+    spots: [
+      "Taj Mahal",
+      "Agra Fort",
+      "Mehtab Bagh",
+      "Fatehpur Sikri",
+      "Itmad-ud-Daulah",
+      "Akbar's Tomb",
+      "More",
+    ],
+    routes: ["Varanasi to Agra", "Lucknow to Agra", "Allahabad to Agra", "Agra local sightseeing"],
+  },
+];
+
+export const packages = [
+  {
+    image: "up-photo-varanasi.jpg",
+    alt: "Varanasi Ayodhya Prayagraj tour package",
+    title: "Varanasi - Ayodhya - Prayagraj Pilgrimage",
+    text: "A trusted holy-route plan covering Kashi Vishwanath, Ganga Aarti, Ram Mandir, Saryu, and Triveni Sangam.",
+    includes: ["AC cab", "Hotel options", "Darshan-friendly timing"],
+    reviews: "(38 reviews)",
+    price: "Rs 7,500",
+    duration: "3D/2N",
+    location: "UP Circuit",
+  },
+  {
+    image: "up-photo-mirzapur.jpg",
+    alt: "Chitrakoot Mirzapur Vindhyachal tour package",
+    title: "Chitrakoot - Mirzapur - Vindhyachal Trip",
+    text: "A balanced spiritual and nature route with Ramghat, Kamadgiri, Vindhyavasini Mandir, and scenic waterfall stops.",
+    includes: ["Local driver", "Flexible stops", "Family route plan"],
+    reviews: "(24 reviews)",
+    price: "Rs 8,900",
+    duration: "3D/2N",
+    location: "Bundelkhand",
+  },
+  {
+    image: "up-photo-lucknow.jpg",
+    alt: "Lucknow Kanpur city travel package",
+    title: "Lucknow - Kanpur Heritage & City Cab",
+    text: "A comfortable city-to-city plan for airport pickup, heritage sightseeing, food trails, meetings, and onward travel.",
+    includes: ["Airport pickup", "City sightseeing", "Outstation cab"],
+    reviews: "(31 reviews)",
+    price: "Rs 5,500",
+    duration: "2D/1N",
+    location: "Central UP",
+  },
+  {
+    image: "up-photo-agra.jpg",
+    alt: "Agra Taj Mahal heritage tour package",
+    title: "Agra Taj Mahal & Heritage Cab",
+    text: "A relaxed Agra plan covering Taj Mahal, Agra Fort, Mehtab Bagh sunset views, Fatehpur Sikri, and local transfers.",
+    includes: ["Private cab", "Sunrise timing", "Heritage stops"],
+    reviews: "(29 reviews)",
+    price: "Rs 4,900",
+    duration: "2D/1N",
+    location: "Agra",
+  },
+];
+
+export const testimonials = [
+  {
+    text: "Our Varanasi and Ayodhya trip was planned with proper darshan timing, clean cab service, and no rushing for elders.",
+    name: "Shivam Mishra",
+    trip: "Varanasi to Ayodhya family trip",
+  },
+  {
+    text: "The driver knew the Prayagraj and Chitrakoot route well. Stops were planned nicely, and the budget was clear from day one.",
+    name: "Priya Srivastava",
+    trip: "Prayagraj and Chitrakoot circuit",
+    featured: true,
+  },
+  {
+    text: "We booked Agra, Lucknow, Kanpur and then Mirzapur. The team adjusted the route quickly when our train time changed.",
+    name: "Amit Verma",
+    trip: "Agra, Lucknow, Kanpur and Mirzapur cab",
+  },
+];
+
+export const galleryImages = [
+  "up-photo-varanasi.jpg",
+  "up-photo-ayodhya.jpg",
+  "up-photo-prayagraj.jpg",
+  "up-photo-mirzapur.jpg",
+  "up-photo-lucknow.jpg",
+  "up-photo-agra.jpg",
+];
+
+export const cabRoutes = [
+  ["Varanasi to Ayodhya", "Same day / 2D", "Temple darshan route with flexible stops"],
+  ["Allahabad to Ayodhya", "Same day / 2D", "Ram Mandir route with private cab and flexible pickup"],
+  ["Varanasi to Prayagraj", "Same day", "Sangam, Anand Bhavan, Bade Hanuman Mandir"],
+  ["Varanasi to Agra", "2D/1N", "Taj Mahal, Agra Fort, Mehtab Bagh"],
+  ["Lucknow to Kanpur", "Same day", "Airport, business, city transfers"],
+  ["Prayagraj to Chitrakoot", "2D/1N", "Ramghat, Kamadgiri, relaxed pilgrimage"],
+  ["Varanasi to Mirzapur", "Same day", "Vindhyachal temple and waterfall stops"],
+];
+
+export const blogPosts = [
+  {
+    slug: "varanasi-ayodhya-prayagraj-itinerary",
+    title: "Best 3 Day Varanasi Ayodhya Prayagraj Itinerary",
+    excerpt: "A simple holy-route plan with darshan timing, cab flow, and overnight stay guidance.",
+  },
+  {
+    slug: "agra-one-day-trip",
+    title: "How To Plan A One Day Agra Trip",
+    excerpt: "Taj Mahal sunrise, Agra Fort, lunch timing, Mehtab Bagh, and cab planning in one clean route.",
+  },
+  {
+    slug: "chitrakoot-mirzapur-guide",
+    title: "Chitrakoot And Mirzapur Travel Guide",
+    excerpt: "A relaxed UP nature and pilgrimage circuit for families starting from Varanasi or Prayagraj.",
+  },
+];
